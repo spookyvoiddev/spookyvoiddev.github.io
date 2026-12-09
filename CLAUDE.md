@@ -116,13 +116,12 @@ builds `_site/` and pushes it to `gh-pages` via
 - Consecutive roles at one company render grouped under one company header
   on a timeline, LinkedIn-style (owner, 2026-11-24). List entries newest first.
 - Locked games per role (don't add to wrong role):
-  - Senior Tester II @ Epic: none yet (add only when the owner names them)
-  - Senior Tester @ Epic: Fortnite: Blitz Royale
-  - Tester II @ Epic: Fortnite: Battle Royale
+  - All Epic roles (Senior Tester II, Senior Tester, Tester II): no credits.
+    The owner keeps the specific Fortnite modes they worked on off the public
+    site (owner, 2026-12-09). Don't add them back.
   - QA Specialist @ The Behemoth: Alien Hominid Invasion, Alien Hominid HD,
     BattleBlock Theater Remastered
-- Do not write "Blitz QA" anywhere — that is an internal team name. The game
-  mode "Fortnite: Blitz Royale" is fine and intentional.
+- Do not write "Blitz QA" anywhere — that is an internal team name.
 
 ## Migration scripts
 
